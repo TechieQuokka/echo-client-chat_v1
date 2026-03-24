@@ -34,6 +34,7 @@ pub async fn run(
             }
         }
     });
+    drop(bridge_tx);
 
     loop {
         tokio::select! {

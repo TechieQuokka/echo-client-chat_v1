@@ -1,0 +1,18 @@
+[package]
+name = "echo-client-chat"
+version = "1.0.1"
+edition = "2021"
+
+[[bin]]
+name = "echo-client-chat"
+path = "src/main.rs"
+
+[dependencies]
+sdk               = { path = "../sdk" }
+serde             = { version = "1", features = ["derive"] }
+serde_json        = "1"
+tokio             = { version = "1", features = ["full"] }
+tokio-tungstenite = "0.24"
+tungstenite       = "0.24"
+futures-util      = "0.3"
+uuid              = { version = "1", features = ["v4"] }
